@@ -1,0 +1,10 @@
+{
+  "description": "Track ELO ratings and compare player rankings to measure competitive performance and progress.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
